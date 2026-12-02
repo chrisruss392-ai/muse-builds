@@ -1,0 +1,2 @@
+rootProject.name = "TapCounter"
+include(":app")
